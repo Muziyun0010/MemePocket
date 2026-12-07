@@ -189,6 +189,428 @@
           "git_blob_sha": "a0707be59ce40689cf5c804753ec08bbe8bddd71"
         }
       ]
+    },
+    {
+      "id": "gpt-crosspet",
+      "character": "GPT白龙娘",
+      "artist": "CrossPet",
+      "design": "ZipZipPipe",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "source": "https://github.com/lokicorvus/crosspet/tree/main/characters/gpt",
+      "items": [
+        {
+          "id": "crosspet-annoyed",
+          "tags": [
+            "不满",
+            "嫌弃"
+          ],
+          "path": "assets/gpt/crosspet/annoyed.webp",
+          "source": "https://github.com/lokicorvus/crosspet/blob/main/characters/gpt/annoyed.webp",
+          "git_blob_sha": "b6b4f9ac4f1d5a22fec570d2523dd54a5f6c0077"
+        },
+        {
+          "id": "crosspet-asking",
+          "tags": [
+            "疑问",
+            "询问"
+          ],
+          "path": "assets/gpt/crosspet/asking.webp",
+          "source": "https://github.com/lokicorvus/crosspet/blob/main/characters/gpt/asking.webp",
+          "git_blob_sha": "94f157ce4fa0186527319168c5173ec919e66a62"
+        },
+        {
+          "id": "crosspet-coaxed",
+          "tags": [
+            "被哄好",
+            "安抚"
+          ],
+          "path": "assets/gpt/crosspet/coaxed.webp",
+          "source": "https://github.com/lokicorvus/crosspet/blob/main/characters/gpt/coaxed.webp",
+          "git_blob_sha": "fa628ae0ba6e6a70e9193dd52c828acfdc25d84d"
+        },
+        {
+          "id": "crosspet-dizzy",
+          "tags": [
+            "晕",
+            "力竭"
+          ],
+          "path": "assets/gpt/crosspet/dizzy.webp",
+          "source": "https://github.com/lokicorvus/crosspet/blob/main/characters/gpt/dizzy.webp",
+          "git_blob_sha": "b606506273d77b834a3972f81c32417a0637af14"
+        },
+        {
+          "id": "crosspet-drawing",
+          "tags": [
+            "画画",
+            "创作"
+          ],
+          "path": "assets/gpt/crosspet/drawing.webp",
+          "source": "https://github.com/lokicorvus/crosspet/blob/main/characters/gpt/drawing.webp",
+          "git_blob_sha": "b0fcb64f90f62241a9b70af6c9242db4a02d33ea"
+        },
+        {
+          "id": "crosspet-bye",
+          "tags": [
+            "再见",
+            "告别"
+          ],
+          "path": "assets/gpt/crosspet/bye.webp",
+          "source": "https://github.com/lokicorvus/crosspet/blob/main/characters/gpt/bye.webp",
+          "git_blob_sha": "dfd55b4575c7b19c8d40fc434b1c6cdb604f9323"
+        }
+      ]
+    },
+    {
+      "id": "feedback",
+      "character": "反馈",
+      "license": "MIT",
+      "source": "Microsoft Fluent Emoji",
+      "items": [
+        {
+          "description": "认可这条",
+          "tags": [
+            "反馈",
+            "认可这条"
+          ],
+          "occasion": "赞同这条回复里的建议。",
+          "id": "feedback-approve",
+          "collection": "feedback",
+          "sha256": "a48dbe89a1a16969593db76f5bec45e9e537e0f090e7609caa8d9a3ff598d1d2",
+          "source": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Thumbs%20up/Default/3D/thumbs_up_3d_default.png",
+          "path": "assets/feedback/feedback-approve.png",
+          "git_blob_sha": "f179654f56b4b2bad5669cde934d7eaefe971105",
+          "original_image_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Thumbs%20up/Default/3D/thumbs_up_3d_default.png"
+        },
+        {
+          "description": "这版不合适",
+          "tags": [
+            "反馈",
+            "这版不合适"
+          ],
+          "occasion": "对这条回复表达不满意。",
+          "id": "feedback-dislike",
+          "collection": "feedback",
+          "sha256": "12020dc8a616138d0ab3daa94008b97d0ed35dbdb1f0d80d5f17657e8aee492f",
+          "source": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Thumbs%20down/Default/3D/thumbs_down_3d_default.png",
+          "path": "assets/feedback/feedback-dislike.png",
+          "git_blob_sha": "6345d92dbffa01c429e7f42986c0a1b6c08eaa2e",
+          "original_image_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Thumbs%20down/Default/3D/thumbs_down_3d_default.png"
+        },
+        {
+          "description": "重答这条",
+          "tags": [
+            "反馈",
+            "重答这条"
+          ],
+          "occasion": "请重新回答贴表情的这条回复。",
+          "id": "feedback-redo",
+          "collection": "feedback",
+          "sha256": "f43c7b042dfef8a3a288e9ee54119caaca68f3b3a85493bfaf53abfa436d471c",
+          "source": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Counterclockwise%20arrows%20button/3D/counterclockwise_arrows_button_3d.png",
+          "path": "assets/feedback/feedback-redo.png",
+          "git_blob_sha": "f2cdad86b47bce4ba79936492e92fdf82b45a470",
+          "original_image_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Counterclockwise%20arrows%20button/3D/counterclockwise_arrows_button_3d.png"
+        },
+        {
+          "description": "等一下",
+          "tags": [
+            "反馈",
+            "等一下"
+          ],
+          "occasion": "示意先停下来，等下一条补充。",
+          "id": "feedback-pause",
+          "collection": "feedback",
+          "sha256": "628ce66757a7567a3f16ff54793b83e06f4a34c56b9eba76b5d24dee2e9c2edc",
+          "source": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Pause%20button/3D/pause_button_3d.png",
+          "path": "assets/feedback/feedback-pause.png",
+          "git_blob_sha": "d3e578c493a11a486c6ec0cef01a4d46afb91a6e",
+          "original_image_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Pause%20button/3D/pause_button_3d.png"
+        },
+        {
+          "description": "这点没懂",
+          "tags": [
+            "反馈",
+            "这点没懂"
+          ],
+          "occasion": "标出这条回复里让人困惑的地方。",
+          "id": "feedback-question",
+          "collection": "feedback",
+          "sha256": "cd29da5c3886e1e25726d3cf6ff79faa2f0d631b1c0873b115be287d358fc4be",
+          "source": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Thinking%20face/3D/thinking_face_3d.png",
+          "path": "assets/feedback/feedback-question.png",
+          "git_blob_sha": "ff665868ee96d7ece0cfe761eb781641ac5dde2a",
+          "original_image_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Thinking%20face/3D/thinking_face_3d.png"
+        },
+        {
+          "description": "展开讲讲",
+          "tags": [
+            "反馈",
+            "展开讲讲"
+          ],
+          "occasion": "请针对贴表情的那条回复补充细节。",
+          "id": "feedback-expand",
+          "collection": "feedback",
+          "sha256": "b9bdb19ef2e550923bc4f541de049f1633883619564b2aa140a968eaf1d69a0d",
+          "source": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Speech%20balloon/3D/speech_balloon_3d.png",
+          "path": "assets/feedback/feedback-expand.png",
+          "git_blob_sha": "c32bd558402990eaa149f48126ea3066f1240802",
+          "original_image_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Speech%20balloon/3D/speech_balloon_3d.png"
+        },
+        {
+          "description": "请复核",
+          "tags": [
+            "反馈",
+            "请复核"
+          ],
+          "occasion": "指出这条回复里可能有错，请回看核对。",
+          "id": "feedback-review",
+          "collection": "feedback",
+          "sha256": "318f534c5d93100443f6e48defc47d76140473d797087af5821587f0feb8003c",
+          "source": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Warning/3D/warning_3d.png",
+          "path": "assets/feedback/feedback-review.png",
+          "git_blob_sha": "38a27e8f0314943339e45a6692a7181e9359707f",
+          "original_image_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Warning/3D/warning_3d.png"
+        },
+        {
+          "description": "沿这版继续",
+          "tags": [
+            "反馈",
+            "沿这版继续"
+          ],
+          "occasion": "示意按这条建议的方向往下做。",
+          "id": "feedback-continue",
+          "collection": "feedback",
+          "sha256": "0731d5e1ba56a3929bcd05526af88faa504440127e5f0d1d2956ebf7d2e4a114",
+          "source": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Play%20button/3D/play_button_3d.png",
+          "path": "assets/feedback/feedback-continue.png",
+          "git_blob_sha": "6903103e606750f9b1d3e1ff5e8b145ec0e41371",
+          "original_image_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Play%20button/3D/play_button_3d.png"
+        }
+      ]
+    },
+    {
+      "id": "bocchi_the_rock",
+      "character": "孤独摇滚！",
+      "items": [
+        {
+          "description": "《孤独摇滚！》后藤一里缩着身子、双眼空白的截图",
+          "tags": [
+            "后藤一里",
+            "波奇",
+            "尴尬",
+            "自嘲",
+            "空白眼",
+            "缩成一团"
+          ],
+          "occasion": "自己被指出犯了很明显的错误时，在轻松语境里表达尴尬、自嘲。",
+          "id": "bocchi-blank",
+          "collection": "bocchi_the_rock",
+          "sha256": "1869ffb33783d20088db03319581baa6622a6de28589d91d3fea15b10a844f6b",
+          "source": "https://club.gamersky.com/activity/609098?club=163",
+          "path": "assets/bocchi_the_rock/bocchi-blank.jpg",
+          "git_blob_sha": "3005d8a08aa91f7217e4ab5be80bd680ad6d338f",
+          "original_image_url": "https://img1.gamersky.com/upimg/users/2022/10/19/small_202210191538329031.jpg"
+        },
+        {
+          "description": "CORE 绘制的山田凉，半眯眼、微微笑着竖起拇指，旁边一颗黄色星星。",
+          "tags": [
+            "山田凉",
+            "拇指",
+            "认同",
+            "会心",
+            "得意"
+          ],
+          "occasion": "轻松地表示认可、说定了、交给我；也适合完成一件小事后克制地得意。",
+          "id": "ryo-thumb",
+          "collection": "bocchi_the_rock",
+          "sha256": "a2a26cf5fd9f7cfbbceb44a4374af4aab4ccf13f4bd260705d0350d5e53725ba",
+          "source": "https://twiman.net/user/1702468142/illust/1765037050791948594",
+          "path": "assets/bocchi_the_rock/ryo-thumb.jpg",
+          "git_blob_sha": "617cf24f835a5237b86d0d15f4fc0159c2df5d49",
+          "original_image_url": "https://pbs.twimg.com/media/GH6r1U2aUAAoSy2.jpg"
+        }
+      ]
+    },
+    {
+      "id": "dungeon_meshi",
+      "character": "迷宫饭",
+      "items": [
+        {
+          "description": "动画第二集中玛露希尔双手捧脸、面色发紫、瞪眼张嘴尖叫。",
+          "tags": [
+            "玛露希尔",
+            "捧脸",
+            "尖叫",
+            "震惊",
+            "崩溃"
+          ],
+          "occasion": "发现一个荒唐的结果、意外的巨大落差，或夸张表现自己被吓到了。",
+          "id": "marcille-scream",
+          "collection": "dungeon_meshi",
+          "sha256": "0f1eda5548da0e47e6c00f1ac5df6827815b04d459ff16be1946233750583e15",
+          "source": "https://www.reddit.com/r/anime/comments/19424xf/dungeon_meshi_delicious_in_dungeon_episode_2/",
+          "path": "assets/dungeon_meshi/marcille-scream.webp",
+          "git_blob_sha": "80c63ef29a15835eaf7093efb9d645f8702df87f",
+          "original_image_url": "https://i.imgur.com/cdHgF7O.png"
+        },
+        {
+          "description": "玛露希尔脸颊发红，双眉皱起，绿眼睁圆、咬紧牙关，带一点嫌弃和不服气。",
+          "tags": [
+            "玛露希尔",
+            "皱眉",
+            "咬牙",
+            "嫌弃",
+            "不服"
+          ],
+          "occasion": "轻松地表示对离谱方案不买账，或自己遇到烦人的难题；避免指向用户的严肃批评。",
+          "id": "marcille-grimace",
+          "collection": "dungeon_meshi",
+          "sha256": "99d7ffb5978ad241bdc606e9e83e0c63f1cf0b0cfbccf866d2d6a9305b684657",
+          "source": "https://news.gamme.com.tw/1765141",
+          "path": "assets/dungeon_meshi/marcille-grimace.webp",
+          "git_blob_sha": "df30c8cb39c94b0107a781b7747923885466b3e9",
+          "original_image_url": "https://image1.gamme.com.tw/news2/2024/02/4/qZya06KcwNOYrdWZlJ2dlo3Y1d4.webp"
+        }
+      ]
+    },
+    {
+      "id": "frieren",
+      "character": "葬送的芙莉莲",
+      "items": [
+        {
+          "description": "菲伦紫色齐刘海的脸部特写，半垂着眼，嘴角鼓起一点，神情平静地不高兴。",
+          "tags": [
+            "菲伦",
+            "鼓嘴",
+            "不满",
+            "无语",
+            "微妙态度"
+          ],
+          "occasion": "熟人间的小小不满、无语或带一点玩笑的抗议；不适合严重冲突。",
+          "id": "fern-pout",
+          "collection": "frieren",
+          "sha256": "ea4fcd6784d9e15d39fda7d622c975f390922145bcf5ab12d7d65936ae9e3f8e",
+          "source": "https://risibank.fr/media/320273-fern-frieren-pouting",
+          "path": "assets/frieren/fern-pout.png",
+          "git_blob_sha": "27deabf14b0eb3f68236c3a66f15aad1dfd39bfe",
+          "original_image_url": "https://image.noelshack.com/fichiers/2023/40/4/1696541432-fernpouting.png"
+        }
+      ]
+    },
+    {
+      "id": "honkai_star_rail",
+      "character": "崩坏：星穹铁道",
+      "items": [
+        {
+          "description": "黑塔半眯着一只眼、伸手轻拧耳朵，旁边冒出一个紫色大问号，一脸疑惑。",
+          "tags": [
+            "黑塔",
+            "问号",
+            "疑惑",
+            "听不清",
+            "啥情况"
+          ],
+          "occasion": "没听懂、疑惑发问、指出少同步了什么或反问对方怎么回事。",
+          "id": "herta-question",
+          "collection": "honkai_star_rail",
+          "sha256": "31808c0b01f6b5cded1d7d23a2560778e2eafe784f86b096addcf96d01370f62",
+          "source": "https://honkai-star-rail.fandom.com/wiki/File:Sticker_PPG_02_Herta_01.png",
+          "path": "assets/honkai_star_rail/herta-question.webp",
+          "git_blob_sha": "22c1f0792964cef1b1171f716a552ce7ec988d39",
+          "original_image_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/2/28/Sticker_PPG_02_Herta_01.png/revision/latest?cb=20230505074121"
+        },
+        {
+          "description": "银狼无语半眯眼，伸出手指直直指着屏幕，头顶冒出几道紫色锯齿无语线。",
+          "tags": [
+            "银狼",
+            "指",
+            "盯",
+            "抓包",
+            "无语"
+          ],
+          "occasion": "抓包偷懒、点破问题、或者带点促狭地指着对方说话。",
+          "id": "sw-point",
+          "collection": "honkai_star_rail",
+          "sha256": "1420c2bbfff022f4266119d5686af2dbb2b44ef8338a7f429f296faaff445cb1",
+          "source": "https://honkai-star-rail.fandom.com/wiki/File:Sticker_PPG_04_Silver_Wolf_01.png",
+          "path": "assets/honkai_star_rail/sw-point.webp",
+          "git_blob_sha": "96ef6ee35d4a489175861696744fbd91ad464f9f",
+          "original_image_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/9/97/Sticker_PPG_04_Silver_Wolf_01.png/revision/latest?cb=20240201004240"
+        },
+        {
+          "description": "银狼淡定吹着粉色泡泡糖，伸手朝下比了一个倒拇指，满脸嫌弃。",
+          "tags": [
+            "银狼",
+            "倒拇指",
+            "差评",
+            "嫌弃",
+            "打回"
+          ],
+          "occasion": "嫌弃烂方案、打回丑代码、轻松给差评或表达不买账。",
+          "id": "sw-thumbsdown",
+          "collection": "honkai_star_rail",
+          "sha256": "d9f640913ba6c9fef895e50e110ed335d95c8aa55e284876b7dc4650eff37e64",
+          "source": "https://honkai-star-rail.fandom.com/wiki/File:Sticker_PPG_27_Silver_Wolf_LV.999_02.png",
+          "path": "assets/honkai_star_rail/sw-thumbsdown.webp",
+          "git_blob_sha": "13cd7bc00aeec51d6c0af3026c68b3f078d25ad2",
+          "original_image_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/e/e1/Sticker_PPG_27_Silver_Wolf_LV.999_02.png/revision/latest?cb=20260424084842"
+        },
+        {
+          "description": "银狼戴着发光青紫棱镜墨镜，双手抱臂微扬嘴角，一副轻松拿捏的耍帅模样。",
+          "tags": [
+            "银狼",
+            "墨镜",
+            "拿捏",
+            "得意",
+            "搞定"
+          ],
+          "occasion": "顺利解决难题、修完硬核 Bug 或轻松拿捏时的得意接话。",
+          "id": "sw-cool",
+          "collection": "honkai_star_rail",
+          "sha256": "ab4c2a95c544541b10a4a6f6a63ac2544ea05825b10559abc0d0ca7774816d58",
+          "source": "https://honkai-star-rail.fandom.com/wiki/File:Sticker_PPG_27_Silver_Wolf_LV.999_03.png",
+          "path": "assets/honkai_star_rail/sw-cool.webp",
+          "git_blob_sha": "41677da33b3216d206eb6e7a9e6a0599031fd057",
+          "original_image_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/b/bf/Sticker_PPG_27_Silver_Wolf_LV.999_03.png/revision/latest?cb=20260424084839"
+        },
+        {
+          "description": "银狼攥着手柄皱眉瞪眼，头上冒出粉色十字青筋，一副被气炸毛的样子。",
+          "tags": [
+            "银狼",
+            "生气",
+            "炸毛",
+            "吐槽",
+            "烦人"
+          ],
+          "occasion": "吐槽离谱 Bug、工具抽风或 Codex 偷懒时的夸张气恼。",
+          "id": "sw-angry",
+          "collection": "honkai_star_rail",
+          "sha256": "557db8c17b35d627c818fb0b23fba6ac22f83ab33ebcff642eeab27dbf4312b4",
+          "source": "https://honkai-star-rail.fandom.com/wiki/File:Sticker_PPG_19_Silver_Wolf_01.png",
+          "path": "assets/honkai_star_rail/sw-angry.webp",
+          "git_blob_sha": "9e22a38fcadb8753fbeca8ebd3629fa9e7cdca20",
+          "original_image_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/1/14/Sticker_PPG_19_Silver_Wolf_01.png/revision/latest?cb=20250117052000"
+        },
+        {
+          "description": "黑塔眯着弯弯笑眼捂嘴偷笑，带一点促狭和看乐子的神情。",
+          "tags": [
+            "黑塔",
+            "偷笑",
+            "看乐子",
+            "得意",
+            "调侃"
+          ],
+          "occasion": "轻松调侃、看乐子或熟人之间会心一笑。",
+          "id": "herta-giggle",
+          "collection": "honkai_star_rail",
+          "sha256": "d9fd91a8f51f358b76d05b7361c276c7fac4d8ec5f240686375863e893284ce7",
+          "source": "https://honkai-star-rail.fandom.com/wiki/File:Sticker_PPG_11_Herta_01.png",
+          "path": "assets/honkai_star_rail/herta-giggle.webp",
+          "git_blob_sha": "03f22b4bc2276f6fa94f012bae4130a16fa214a0",
+          "original_image_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/9/93/Sticker_PPG_11_Herta_01.png/revision/latest?cb=20231220232741"
+        }
+      ]
     }
   ]
 }
