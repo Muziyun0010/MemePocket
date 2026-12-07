@@ -24,7 +24,15 @@
           "source": "用户提供的 B 站保存图；原始作者及具体授权待核实",
           "license": "unverified",
           "path": "assets/gpt_dragon/hmph.png",
-          "git_blob_sha": "85e4a326dc7565a879b94d3b1c5a16a5d20bc4e2"
+          "git_blob_sha": "85e4a326dc7565a879b94d3b1c5a16a5d20bc4e2",
+          "preview_path": "previews/gpt_dragon/hmph.png.webp.b64",
+          "preview_bytes": 2172,
+          "preview_dimensions": [
+            107,
+            128
+          ],
+          "preview_mime": "image/webp",
+          "preview_source_git_blob_sha": "85e4a326dc7565a879b94d3b1c5a16a5d20bc4e2"
         },
         {
           "id": "gpt-dragon-outraged",
@@ -44,7 +52,15 @@
           "source": "用户提供的 B 站保存图；原始作者及具体授权待核实",
           "license": "unverified",
           "path": "assets/gpt_dragon/outraged.png",
-          "git_blob_sha": "fe3e1b69f1a85c054317cbcb971538688d33bec0"
+          "git_blob_sha": "fe3e1b69f1a85c054317cbcb971538688d33bec0",
+          "preview_path": "previews/gpt_dragon/outraged.png.webp.b64",
+          "preview_bytes": 1784,
+          "preview_dimensions": [
+            105,
+            128
+          ],
+          "preview_mime": "image/webp",
+          "preview_source_git_blob_sha": "fe3e1b69f1a85c054317cbcb971538688d33bec0"
         },
         {
           "id": "gpt-dragon-side-eye",
@@ -65,7 +81,15 @@
           "source": "用户提供的 B 站保存图；原始作者及具体授权待核实",
           "license": "unverified",
           "path": "assets/gpt_dragon/side-eye.png",
-          "git_blob_sha": "2bb8b960cffaf4f6c823a8cd0eeaefa1afbe533b"
+          "git_blob_sha": "2bb8b960cffaf4f6c823a8cd0eeaefa1afbe533b",
+          "preview_path": "previews/gpt_dragon/side-eye.png.webp.b64",
+          "preview_bytes": 2062,
+          "preview_dimensions": [
+            118,
+            128
+          ],
+          "preview_mime": "image/webp",
+          "preview_source_git_blob_sha": "2bb8b960cffaf4f6c823a8cd0eeaefa1afbe533b"
         },
         {
           "id": "gpt-dragon-stubborn",
@@ -85,7 +109,15 @@
           "source": "用户提供的 B 站保存图；原始作者及具体授权待核实",
           "license": "unverified",
           "path": "assets/gpt_dragon/stubborn.png",
-          "git_blob_sha": "2be2e92b6fb79e00408e5a298ad159f9cfa5cd97"
+          "git_blob_sha": "2be2e92b6fb79e00408e5a298ad159f9cfa5cd97",
+          "preview_path": "previews/gpt_dragon/stubborn.png.webp.b64",
+          "preview_bytes": 2160,
+          "preview_dimensions": [
+            128,
+            127
+          ],
+          "preview_mime": "image/webp",
+          "preview_source_git_blob_sha": "2be2e92b6fb79e00408e5a298ad159f9cfa5cd97"
         },
         {
           "id": "gpt-dragon-nope",
@@ -105,7 +137,15 @@
           "source": "用户提供的 B 站保存图；原始作者及具体授权待核实",
           "license": "unverified",
           "path": "assets/gpt_dragon/nope.png",
-          "git_blob_sha": "84bbf72ae39d19dc5ec2c3c3b79b4ae8b2aa2649"
+          "git_blob_sha": "84bbf72ae39d19dc5ec2c3c3b79b4ae8b2aa2649",
+          "preview_path": "previews/gpt_dragon/nope.png.webp.b64",
+          "preview_bytes": 2188,
+          "preview_dimensions": [
+            113,
+            128
+          ],
+          "preview_mime": "image/webp",
+          "preview_source_git_blob_sha": "84bbf72ae39d19dc5ec2c3c3b79b4ae8b2aa2649"
         },
         {
           "id": "gpt-dragon-flustered",
@@ -125,7 +165,15 @@
           "source": "用户提供的 B 站保存图；原始作者及具体授权待核实",
           "license": "unverified",
           "path": "assets/gpt_dragon/flustered.png",
-          "git_blob_sha": "004c973d24f301025387edfb823bcb530d2620b0"
+          "git_blob_sha": "004c973d24f301025387edfb823bcb530d2620b0",
+          "preview_path": "previews/gpt_dragon/flustered.png.webp.b64",
+          "preview_bytes": 2064,
+          "preview_dimensions": [
+            107,
+            128
+          ],
+          "preview_mime": "image/webp",
+          "preview_source_git_blob_sha": "004c973d24f301025387edfb823bcb530d2620b0"
         },
         {
           "id": "gpt-dragon-shrink",
@@ -145,7 +193,15 @@
           "source": "用户提供的 B 站保存图；原始作者及具体授权待核实",
           "license": "unverified",
           "path": "assets/gpt_dragon/shrink.png",
-          "git_blob_sha": "73ed5a8cea86d34abfc73a4868d4e15df06fef6a"
+          "git_blob_sha": "73ed5a8cea86d34abfc73a4868d4e15df06fef6a",
+          "preview_path": "previews/gpt_dragon/shrink.png.webp.b64",
+          "preview_bytes": 2014,
+          "preview_dimensions": [
+            106,
+            128
+          ],
+          "preview_mime": "image/webp",
+          "preview_source_git_blob_sha": "73ed5a8cea86d34abfc73a4868d4e15df06fef6a"
         },
         {
           "id": "gpt-dragon-angry",
@@ -165,7 +221,15 @@
           "source": "用户提供的 B 站保存图；原始作者及具体授权待核实",
           "license": "unverified",
           "path": "assets/gpt_dragon/angry.png",
-          "git_blob_sha": "b8b2da2ba85145b1a2ecd62a7bf89e113ac16857"
+          "git_blob_sha": "b8b2da2ba85145b1a2ecd62a7bf89e113ac16857",
+          "preview_path": "previews/gpt_dragon/angry.png.webp.b64",
+          "preview_bytes": 1756,
+          "preview_dimensions": [
+            104,
+            128
+          ],
+          "preview_mime": "image/webp",
+          "preview_source_git_blob_sha": "b8b2da2ba85145b1a2ecd62a7bf89e113ac16857"
         },
         {
           "id": "gpt-dragon-laugh",
@@ -186,7 +250,15 @@
           "source": "用户提供的 B 站保存图；原始作者及具体授权待核实",
           "license": "unverified",
           "path": "assets/gpt_dragon/laugh.png",
-          "git_blob_sha": "a0707be59ce40689cf5c804753ec08bbe8bddd71"
+          "git_blob_sha": "a0707be59ce40689cf5c804753ec08bbe8bddd71",
+          "preview_path": "previews/gpt_dragon/laugh.png.webp.b64",
+          "preview_bytes": 2012,
+          "preview_dimensions": [
+            128,
+            106
+          ],
+          "preview_mime": "image/webp",
+          "preview_source_git_blob_sha": "a0707be59ce40689cf5c804753ec08bbe8bddd71"
         }
       ]
     },
@@ -207,7 +279,15 @@
           ],
           "path": "assets/gpt/crosspet/annoyed.webp",
           "source": "https://github.com/lokicorvus/crosspet/blob/main/characters/gpt/annoyed.webp",
-          "git_blob_sha": "b6b4f9ac4f1d5a22fec570d2523dd54a5f6c0077"
+          "git_blob_sha": "b6b4f9ac4f1d5a22fec570d2523dd54a5f6c0077",
+          "preview_path": "previews/gpt/crosspet/annoyed.webp.webp.b64",
+          "preview_bytes": 2448,
+          "preview_dimensions": [
+            71,
+            80
+          ],
+          "preview_mime": "image/webp",
+          "preview_source_git_blob_sha": "b6b4f9ac4f1d5a22fec570d2523dd54a5f6c0077"
         },
         {
           "id": "crosspet-asking",
@@ -217,7 +297,15 @@
           ],
           "path": "assets/gpt/crosspet/asking.webp",
           "source": "https://github.com/lokicorvus/crosspet/blob/main/characters/gpt/asking.webp",
-          "git_blob_sha": "94f157ce4fa0186527319168c5173ec919e66a62"
+          "git_blob_sha": "94f157ce4fa0186527319168c5173ec919e66a62",
+          "preview_path": "previews/gpt/crosspet/asking.webp.webp.b64",
+          "preview_bytes": 2768,
+          "preview_dimensions": [
+            74,
+            80
+          ],
+          "preview_mime": "image/webp",
+          "preview_source_git_blob_sha": "94f157ce4fa0186527319168c5173ec919e66a62"
         },
         {
           "id": "crosspet-coaxed",
@@ -227,7 +315,15 @@
           ],
           "path": "assets/gpt/crosspet/coaxed.webp",
           "source": "https://github.com/lokicorvus/crosspet/blob/main/characters/gpt/coaxed.webp",
-          "git_blob_sha": "fa628ae0ba6e6a70e9193dd52c828acfdc25d84d"
+          "git_blob_sha": "fa628ae0ba6e6a70e9193dd52c828acfdc25d84d",
+          "preview_path": "previews/gpt/crosspet/coaxed.webp.webp.b64",
+          "preview_bytes": 2474,
+          "preview_dimensions": [
+            73,
+            80
+          ],
+          "preview_mime": "image/webp",
+          "preview_source_git_blob_sha": "fa628ae0ba6e6a70e9193dd52c828acfdc25d84d"
         },
         {
           "id": "crosspet-dizzy",
@@ -237,7 +333,15 @@
           ],
           "path": "assets/gpt/crosspet/dizzy.webp",
           "source": "https://github.com/lokicorvus/crosspet/blob/main/characters/gpt/dizzy.webp",
-          "git_blob_sha": "b606506273d77b834a3972f81c32417a0637af14"
+          "git_blob_sha": "b606506273d77b834a3972f81c32417a0637af14",
+          "preview_path": "previews/gpt/crosspet/dizzy.webp.webp.b64",
+          "preview_bytes": 2438,
+          "preview_dimensions": [
+            67,
+            80
+          ],
+          "preview_mime": "image/webp",
+          "preview_source_git_blob_sha": "b606506273d77b834a3972f81c32417a0637af14"
         },
         {
           "id": "crosspet-drawing",
@@ -247,7 +351,15 @@
           ],
           "path": "assets/gpt/crosspet/drawing.webp",
           "source": "https://github.com/lokicorvus/crosspet/blob/main/characters/gpt/drawing.webp",
-          "git_blob_sha": "b0fcb64f90f62241a9b70af6c9242db4a02d33ea"
+          "git_blob_sha": "b0fcb64f90f62241a9b70af6c9242db4a02d33ea",
+          "preview_path": "previews/gpt/crosspet/drawing.webp.webp.b64",
+          "preview_bytes": 2416,
+          "preview_dimensions": [
+            67,
+            80
+          ],
+          "preview_mime": "image/webp",
+          "preview_source_git_blob_sha": "b0fcb64f90f62241a9b70af6c9242db4a02d33ea"
         },
         {
           "id": "crosspet-bye",
@@ -257,7 +369,15 @@
           ],
           "path": "assets/gpt/crosspet/bye.webp",
           "source": "https://github.com/lokicorvus/crosspet/blob/main/characters/gpt/bye.webp",
-          "git_blob_sha": "dfd55b4575c7b19c8d40fc434b1c6cdb604f9323"
+          "git_blob_sha": "dfd55b4575c7b19c8d40fc434b1c6cdb604f9323",
+          "preview_path": "previews/gpt/crosspet/bye.webp.webp.b64",
+          "preview_bytes": 2284,
+          "preview_dimensions": [
+            58,
+            80
+          ],
+          "preview_mime": "image/webp",
+          "preview_source_git_blob_sha": "dfd55b4575c7b19c8d40fc434b1c6cdb604f9323"
         }
       ]
     },
@@ -280,7 +400,15 @@
           "source": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Thumbs%20up/Default/3D/thumbs_up_3d_default.png",
           "path": "assets/feedback/feedback-approve.png",
           "git_blob_sha": "f179654f56b4b2bad5669cde934d7eaefe971105",
-          "original_image_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Thumbs%20up/Default/3D/thumbs_up_3d_default.png"
+          "original_image_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Thumbs%20up/Default/3D/thumbs_up_3d_default.png",
+          "preview_path": "previews/feedback/feedback-approve.png.webp.b64",
+          "preview_bytes": 2142,
+          "preview_dimensions": [
+            128,
+            128
+          ],
+          "preview_mime": "image/webp",
+          "preview_source_git_blob_sha": "f179654f56b4b2bad5669cde934d7eaefe971105"
         },
         {
           "description": "这版不合适",
@@ -295,7 +423,15 @@
           "source": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Thumbs%20down/Default/3D/thumbs_down_3d_default.png",
           "path": "assets/feedback/feedback-dislike.png",
           "git_blob_sha": "6345d92dbffa01c429e7f42986c0a1b6c08eaa2e",
-          "original_image_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Thumbs%20down/Default/3D/thumbs_down_3d_default.png"
+          "original_image_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Thumbs%20down/Default/3D/thumbs_down_3d_default.png",
+          "preview_path": "previews/feedback/feedback-dislike.png.webp.b64",
+          "preview_bytes": 2138,
+          "preview_dimensions": [
+            128,
+            128
+          ],
+          "preview_mime": "image/webp",
+          "preview_source_git_blob_sha": "6345d92dbffa01c429e7f42986c0a1b6c08eaa2e"
         },
         {
           "description": "重答这条",
@@ -310,7 +446,15 @@
           "source": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Counterclockwise%20arrows%20button/3D/counterclockwise_arrows_button_3d.png",
           "path": "assets/feedback/feedback-redo.png",
           "git_blob_sha": "f2cdad86b47bce4ba79936492e92fdf82b45a470",
-          "original_image_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Counterclockwise%20arrows%20button/3D/counterclockwise_arrows_button_3d.png"
+          "original_image_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Counterclockwise%20arrows%20button/3D/counterclockwise_arrows_button_3d.png",
+          "preview_path": "previews/feedback/feedback-redo.png.webp.b64",
+          "preview_bytes": 1824,
+          "preview_dimensions": [
+            128,
+            128
+          ],
+          "preview_mime": "image/webp",
+          "preview_source_git_blob_sha": "f2cdad86b47bce4ba79936492e92fdf82b45a470"
         },
         {
           "description": "等一下",
@@ -325,7 +469,15 @@
           "source": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Pause%20button/3D/pause_button_3d.png",
           "path": "assets/feedback/feedback-pause.png",
           "git_blob_sha": "d3e578c493a11a486c6ec0cef01a4d46afb91a6e",
-          "original_image_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Pause%20button/3D/pause_button_3d.png"
+          "original_image_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Pause%20button/3D/pause_button_3d.png",
+          "preview_path": "previews/feedback/feedback-pause.png.webp.b64",
+          "preview_bytes": 1594,
+          "preview_dimensions": [
+            128,
+            128
+          ],
+          "preview_mime": "image/webp",
+          "preview_source_git_blob_sha": "d3e578c493a11a486c6ec0cef01a4d46afb91a6e"
         },
         {
           "description": "这点没懂",
@@ -340,7 +492,15 @@
           "source": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Thinking%20face/3D/thinking_face_3d.png",
           "path": "assets/feedback/feedback-question.png",
           "git_blob_sha": "ff665868ee96d7ece0cfe761eb781641ac5dde2a",
-          "original_image_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Thinking%20face/3D/thinking_face_3d.png"
+          "original_image_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Thinking%20face/3D/thinking_face_3d.png",
+          "preview_path": "previews/feedback/feedback-question.png.webp.b64",
+          "preview_bytes": 2116,
+          "preview_dimensions": [
+            96,
+            96
+          ],
+          "preview_mime": "image/webp",
+          "preview_source_git_blob_sha": "ff665868ee96d7ece0cfe761eb781641ac5dde2a"
         },
         {
           "description": "展开讲讲",
@@ -355,7 +515,15 @@
           "source": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Speech%20balloon/3D/speech_balloon_3d.png",
           "path": "assets/feedback/feedback-expand.png",
           "git_blob_sha": "c32bd558402990eaa149f48126ea3066f1240802",
-          "original_image_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Speech%20balloon/3D/speech_balloon_3d.png"
+          "original_image_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Speech%20balloon/3D/speech_balloon_3d.png",
+          "preview_path": "previews/feedback/feedback-expand.png.webp.b64",
+          "preview_bytes": 2148,
+          "preview_dimensions": [
+            128,
+            128
+          ],
+          "preview_mime": "image/webp",
+          "preview_source_git_blob_sha": "c32bd558402990eaa149f48126ea3066f1240802"
         },
         {
           "description": "请复核",
@@ -370,7 +538,15 @@
           "source": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Warning/3D/warning_3d.png",
           "path": "assets/feedback/feedback-review.png",
           "git_blob_sha": "38a27e8f0314943339e45a6692a7181e9359707f",
-          "original_image_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Warning/3D/warning_3d.png"
+          "original_image_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Warning/3D/warning_3d.png",
+          "preview_path": "previews/feedback/feedback-review.png.webp.b64",
+          "preview_bytes": 2098,
+          "preview_dimensions": [
+            128,
+            128
+          ],
+          "preview_mime": "image/webp",
+          "preview_source_git_blob_sha": "38a27e8f0314943339e45a6692a7181e9359707f"
         },
         {
           "description": "沿这版继续",
@@ -385,7 +561,15 @@
           "source": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Play%20button/3D/play_button_3d.png",
           "path": "assets/feedback/feedback-continue.png",
           "git_blob_sha": "6903103e606750f9b1d3e1ff5e8b145ec0e41371",
-          "original_image_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Play%20button/3D/play_button_3d.png"
+          "original_image_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Play%20button/3D/play_button_3d.png",
+          "preview_path": "previews/feedback/feedback-continue.png.webp.b64",
+          "preview_bytes": 1652,
+          "preview_dimensions": [
+            128,
+            128
+          ],
+          "preview_mime": "image/webp",
+          "preview_source_git_blob_sha": "6903103e606750f9b1d3e1ff5e8b145ec0e41371"
         }
       ]
     },
@@ -410,7 +594,15 @@
           "source": "https://club.gamersky.com/activity/609098?club=163",
           "path": "assets/bocchi_the_rock/bocchi-blank.jpg",
           "git_blob_sha": "3005d8a08aa91f7217e4ab5be80bd680ad6d338f",
-          "original_image_url": "https://img1.gamersky.com/upimg/users/2022/10/19/small_202210191538329031.jpg"
+          "original_image_url": "https://img1.gamersky.com/upimg/users/2022/10/19/small_202210191538329031.jpg",
+          "preview_path": "previews/bocchi_the_rock/bocchi-blank.jpg.webp.b64",
+          "preview_bytes": 2026,
+          "preview_dimensions": [
+            128,
+            121
+          ],
+          "preview_mime": "image/webp",
+          "preview_source_git_blob_sha": "3005d8a08aa91f7217e4ab5be80bd680ad6d338f"
         },
         {
           "description": "CORE 绘制的山田凉，半眯眼、微微笑着竖起拇指，旁边一颗黄色星星。",
@@ -428,7 +620,15 @@
           "source": "https://twiman.net/user/1702468142/illust/1765037050791948594",
           "path": "assets/bocchi_the_rock/ryo-thumb.jpg",
           "git_blob_sha": "617cf24f835a5237b86d0d15f4fc0159c2df5d49",
-          "original_image_url": "https://pbs.twimg.com/media/GH6r1U2aUAAoSy2.jpg"
+          "original_image_url": "https://pbs.twimg.com/media/GH6r1U2aUAAoSy2.jpg",
+          "preview_path": "previews/bocchi_the_rock/ryo-thumb.jpg.webp.b64",
+          "preview_bytes": 2024,
+          "preview_dimensions": [
+            128,
+            122
+          ],
+          "preview_mime": "image/webp",
+          "preview_source_git_blob_sha": "617cf24f835a5237b86d0d15f4fc0159c2df5d49"
         }
       ]
     },
@@ -452,7 +652,15 @@
           "source": "https://www.reddit.com/r/anime/comments/19424xf/dungeon_meshi_delicious_in_dungeon_episode_2/",
           "path": "assets/dungeon_meshi/marcille-scream.webp",
           "git_blob_sha": "80c63ef29a15835eaf7093efb9d645f8702df87f",
-          "original_image_url": "https://i.imgur.com/cdHgF7O.png"
+          "original_image_url": "https://i.imgur.com/cdHgF7O.png",
+          "preview_path": "previews/dungeon_meshi/marcille-scream.webp.webp.b64",
+          "preview_bytes": 1706,
+          "preview_dimensions": [
+            128,
+            72
+          ],
+          "preview_mime": "image/webp",
+          "preview_source_git_blob_sha": "80c63ef29a15835eaf7093efb9d645f8702df87f"
         },
         {
           "description": "玛露希尔脸颊发红，双眉皱起，绿眼睁圆、咬紧牙关，带一点嫌弃和不服气。",
@@ -470,7 +678,15 @@
           "source": "https://news.gamme.com.tw/1765141",
           "path": "assets/dungeon_meshi/marcille-grimace.webp",
           "git_blob_sha": "df30c8cb39c94b0107a781b7747923885466b3e9",
-          "original_image_url": "https://image1.gamme.com.tw/news2/2024/02/4/qZya06KcwNOYrdWZlJ2dlo3Y1d4.webp"
+          "original_image_url": "https://image1.gamme.com.tw/news2/2024/02/4/qZya06KcwNOYrdWZlJ2dlo3Y1d4.webp",
+          "preview_path": "previews/dungeon_meshi/marcille-grimace.webp.webp.b64",
+          "preview_bytes": 1450,
+          "preview_dimensions": [
+            128,
+            72
+          ],
+          "preview_mime": "image/webp",
+          "preview_source_git_blob_sha": "df30c8cb39c94b0107a781b7747923885466b3e9"
         }
       ]
     },
@@ -494,7 +710,15 @@
           "source": "https://risibank.fr/media/320273-fern-frieren-pouting",
           "path": "assets/frieren/fern-pout.png",
           "git_blob_sha": "27deabf14b0eb3f68236c3a66f15aad1dfd39bfe",
-          "original_image_url": "https://image.noelshack.com/fichiers/2023/40/4/1696541432-fernpouting.png"
+          "original_image_url": "https://image.noelshack.com/fichiers/2023/40/4/1696541432-fernpouting.png",
+          "preview_path": "previews/frieren/fern-pout.png.webp.b64",
+          "preview_bytes": 2072,
+          "preview_dimensions": [
+            128,
+            96
+          ],
+          "preview_mime": "image/webp",
+          "preview_source_git_blob_sha": "27deabf14b0eb3f68236c3a66f15aad1dfd39bfe"
         }
       ]
     },
@@ -518,7 +742,15 @@
           "source": "https://honkai-star-rail.fandom.com/wiki/File:Sticker_PPG_02_Herta_01.png",
           "path": "assets/honkai_star_rail/herta-question.webp",
           "git_blob_sha": "22c1f0792964cef1b1171f716a552ce7ec988d39",
-          "original_image_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/2/28/Sticker_PPG_02_Herta_01.png/revision/latest?cb=20230505074121"
+          "original_image_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/2/28/Sticker_PPG_02_Herta_01.png/revision/latest?cb=20230505074121",
+          "preview_path": "previews/honkai_star_rail/herta-question.webp.webp.b64",
+          "preview_bytes": 2588,
+          "preview_dimensions": [
+            80,
+            80
+          ],
+          "preview_mime": "image/webp",
+          "preview_source_git_blob_sha": "22c1f0792964cef1b1171f716a552ce7ec988d39"
         },
         {
           "description": "银狼无语半眯眼，伸出手指直直指着屏幕，头顶冒出几道紫色锯齿无语线。",
@@ -536,7 +768,15 @@
           "source": "https://honkai-star-rail.fandom.com/wiki/File:Sticker_PPG_04_Silver_Wolf_01.png",
           "path": "assets/honkai_star_rail/sw-point.webp",
           "git_blob_sha": "96ef6ee35d4a489175861696744fbd91ad464f9f",
-          "original_image_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/9/97/Sticker_PPG_04_Silver_Wolf_01.png/revision/latest?cb=20240201004240"
+          "original_image_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/9/97/Sticker_PPG_04_Silver_Wolf_01.png/revision/latest?cb=20240201004240",
+          "preview_path": "previews/honkai_star_rail/sw-point.webp.webp.b64",
+          "preview_bytes": 2956,
+          "preview_dimensions": [
+            80,
+            80
+          ],
+          "preview_mime": "image/webp",
+          "preview_source_git_blob_sha": "96ef6ee35d4a489175861696744fbd91ad464f9f"
         },
         {
           "description": "银狼淡定吹着粉色泡泡糖，伸手朝下比了一个倒拇指，满脸嫌弃。",
@@ -554,7 +794,15 @@
           "source": "https://honkai-star-rail.fandom.com/wiki/File:Sticker_PPG_27_Silver_Wolf_LV.999_02.png",
           "path": "assets/honkai_star_rail/sw-thumbsdown.webp",
           "git_blob_sha": "13cd7bc00aeec51d6c0af3026c68b3f078d25ad2",
-          "original_image_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/e/e1/Sticker_PPG_27_Silver_Wolf_LV.999_02.png/revision/latest?cb=20260424084842"
+          "original_image_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/e/e1/Sticker_PPG_27_Silver_Wolf_LV.999_02.png/revision/latest?cb=20260424084842",
+          "preview_path": "previews/honkai_star_rail/sw-thumbsdown.webp.webp.b64",
+          "preview_bytes": 3110,
+          "preview_dimensions": [
+            80,
+            80
+          ],
+          "preview_mime": "image/webp",
+          "preview_source_git_blob_sha": "13cd7bc00aeec51d6c0af3026c68b3f078d25ad2"
         },
         {
           "description": "银狼戴着发光青紫棱镜墨镜，双手抱臂微扬嘴角，一副轻松拿捏的耍帅模样。",
@@ -572,7 +820,15 @@
           "source": "https://honkai-star-rail.fandom.com/wiki/File:Sticker_PPG_27_Silver_Wolf_LV.999_03.png",
           "path": "assets/honkai_star_rail/sw-cool.webp",
           "git_blob_sha": "41677da33b3216d206eb6e7a9e6a0599031fd057",
-          "original_image_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/b/bf/Sticker_PPG_27_Silver_Wolf_LV.999_03.png/revision/latest?cb=20260424084839"
+          "original_image_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/b/bf/Sticker_PPG_27_Silver_Wolf_LV.999_03.png/revision/latest?cb=20260424084839",
+          "preview_path": "previews/honkai_star_rail/sw-cool.webp.webp.b64",
+          "preview_bytes": 3616,
+          "preview_dimensions": [
+            80,
+            80
+          ],
+          "preview_mime": "image/webp",
+          "preview_source_git_blob_sha": "41677da33b3216d206eb6e7a9e6a0599031fd057"
         },
         {
           "description": "银狼攥着手柄皱眉瞪眼，头上冒出粉色十字青筋，一副被气炸毛的样子。",
@@ -590,7 +846,15 @@
           "source": "https://honkai-star-rail.fandom.com/wiki/File:Sticker_PPG_19_Silver_Wolf_01.png",
           "path": "assets/honkai_star_rail/sw-angry.webp",
           "git_blob_sha": "9e22a38fcadb8753fbeca8ebd3629fa9e7cdca20",
-          "original_image_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/1/14/Sticker_PPG_19_Silver_Wolf_01.png/revision/latest?cb=20250117052000"
+          "original_image_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/1/14/Sticker_PPG_19_Silver_Wolf_01.png/revision/latest?cb=20250117052000",
+          "preview_path": "previews/honkai_star_rail/sw-angry.webp.webp.b64",
+          "preview_bytes": 2974,
+          "preview_dimensions": [
+            80,
+            80
+          ],
+          "preview_mime": "image/webp",
+          "preview_source_git_blob_sha": "9e22a38fcadb8753fbeca8ebd3629fa9e7cdca20"
         },
         {
           "description": "黑塔眯着弯弯笑眼捂嘴偷笑，带一点促狭和看乐子的神情。",
@@ -608,7 +872,15 @@
           "source": "https://honkai-star-rail.fandom.com/wiki/File:Sticker_PPG_11_Herta_01.png",
           "path": "assets/honkai_star_rail/herta-giggle.webp",
           "git_blob_sha": "03f22b4bc2276f6fa94f012bae4130a16fa214a0",
-          "original_image_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/9/93/Sticker_PPG_11_Herta_01.png/revision/latest?cb=20231220232741"
+          "original_image_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/9/93/Sticker_PPG_11_Herta_01.png/revision/latest?cb=20231220232741",
+          "preview_path": "previews/honkai_star_rail/herta-giggle.webp.webp.b64",
+          "preview_bytes": 2300,
+          "preview_dimensions": [
+            80,
+            80
+          ],
+          "preview_mime": "image/webp",
+          "preview_source_git_blob_sha": "03f22b4bc2276f6fa94f012bae4130a16fa214a0"
         }
       ]
     }
