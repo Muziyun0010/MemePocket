@@ -1,0 +1,194 @@
+{
+  "version": 1,
+  "collections": [
+    {
+      "id": "gpt_dragon",
+      "character": "GPT白龙娘",
+      "source": "用户提供的 B 站收藏图；原作者及转载授权待核实",
+      "items": [
+        {
+          "id": "gpt-dragon-hmph",
+          "collection": "gpt_dragon",
+          "character": "GPT白龙娘",
+          "tags": [
+            "冷哼",
+            "闭眼抱臂",
+            "假装不理"
+          ],
+          "description": "闭眼撇嘴，抱臂冷哼。",
+          "sha256": "5386184da6727327f8fcb012b91a9dd35f09ad4ca1502fc8baee032878d63165",
+          "dimensions": [
+            594,
+            710
+          ],
+          "source": "用户提供的 B 站保存图；原始作者及具体授权待核实",
+          "license": "unverified",
+          "path": "assets/gpt_dragon/hmph.png",
+          "git_blob_sha": "85e4a326dc7565a879b94d3b1c5a16a5d20bc4e2"
+        },
+        {
+          "id": "gpt-dragon-outraged",
+          "collection": "gpt_dragon",
+          "character": "GPT白龙娘",
+          "tags": [
+            "炸毛",
+            "震惊",
+            "不服"
+          ],
+          "description": "白眼状瞳孔，攥拳，明显炸毛。",
+          "sha256": "67bb791a396a3fc2796877950c856937af531f6880d0274f1215c2fd2fb7ce80",
+          "dimensions": [
+            672,
+            822
+          ],
+          "source": "用户提供的 B 站保存图；原始作者及具体授权待核实",
+          "license": "unverified",
+          "path": "assets/gpt_dragon/outraged.png",
+          "git_blob_sha": "fe3e1b69f1a85c054317cbcb971538688d33bec0"
+        },
+        {
+          "id": "gpt-dragon-side-eye",
+          "collection": "gpt_dragon",
+          "character": "GPT白龙娘",
+          "tags": [
+            "嫌弃",
+            "斜眼",
+            "抱臂",
+            "无语"
+          ],
+          "description": "抱臂半垂眼斜视。",
+          "sha256": "15c73e33d7be073efe9283ffbeec6887d16edbe1de3175cddb9e70d07e7f4c50",
+          "dimensions": [
+            680,
+            739
+          ],
+          "source": "用户提供的 B 站保存图；原始作者及具体授权待核实",
+          "license": "unverified",
+          "path": "assets/gpt_dragon/side-eye.png",
+          "git_blob_sha": "2bb8b960cffaf4f6c823a8cd0eeaefa1afbe533b"
+        },
+        {
+          "id": "gpt-dragon-stubborn",
+          "collection": "gpt_dragon",
+          "character": "GPT白龙娘",
+          "tags": [
+            "倔强",
+            "不高兴",
+            "侧身"
+          ],
+          "description": "侧身攥拳，皱眉望向一边。",
+          "sha256": "eff4f385b1097008d36c3fbbc13316f59ab118eb650f529b2d7b42656595f6be",
+          "dimensions": [
+            891,
+            884
+          ],
+          "source": "用户提供的 B 站保存图；原始作者及具体授权待核实",
+          "license": "unverified",
+          "path": "assets/gpt_dragon/stubborn.png",
+          "git_blob_sha": "2be2e92b6fb79e00408e5a298ad159f9cfa5cd97"
+        },
+        {
+          "id": "gpt-dragon-nope",
+          "collection": "gpt_dragon",
+          "character": "GPT白龙娘",
+          "tags": [
+            "不给",
+            "摸头",
+            "抗议"
+          ],
+          "description": "被摸头时脸红，攥住衣襟，字幕「不给」。",
+          "sha256": "f8aa5726f22ed52d66918936ba0548f0c65c2535fc7e24382eb880d7dce6a824",
+          "dimensions": [
+            898,
+            1017
+          ],
+          "source": "用户提供的 B 站保存图；原始作者及具体授权待核实",
+          "license": "unverified",
+          "path": "assets/gpt_dragon/nope.png",
+          "git_blob_sha": "84bbf72ae39d19dc5ec2c3c3b79b4ae8b2aa2649"
+        },
+        {
+          "id": "gpt-dragon-flustered",
+          "collection": "gpt_dragon",
+          "character": "GPT白龙娘",
+          "tags": [
+            "害羞",
+            "惊呆",
+            "脸红"
+          ],
+          "description": "脸颊通红，睁大眼睛，瞳孔缩小。",
+          "sha256": "f4ac0a01f2d04676c1eee7d35418d0d9c16e086743463d0fa243f1e23864a617",
+          "dimensions": [
+            716,
+            860
+          ],
+          "source": "用户提供的 B 站保存图；原始作者及具体授权待核实",
+          "license": "unverified",
+          "path": "assets/gpt_dragon/flustered.png",
+          "git_blob_sha": "004c973d24f301025387edfb823bcb530d2620b0"
+        },
+        {
+          "id": "gpt-dragon-shrink",
+          "collection": "gpt_dragon",
+          "character": "GPT白龙娘",
+          "tags": [
+            "缩水",
+            "反驳",
+            "炸毛"
+          ],
+          "description": "脸红张嘴争辩，字幕「谁缩水」部分可见。",
+          "sha256": "e0b08449e38c3ead1d5cfba36bc6f04f7a4ac9c0e0a5de65b97664f06f99e416",
+          "dimensions": [
+            646,
+            781
+          ],
+          "source": "用户提供的 B 站保存图；原始作者及具体授权待核实",
+          "license": "unverified",
+          "path": "assets/gpt_dragon/shrink.png",
+          "git_blob_sha": "73ed5a8cea86d34abfc73a4868d4e15df06fef6a"
+        },
+        {
+          "id": "gpt-dragon-angry",
+          "collection": "gpt_dragon",
+          "character": "GPT白龙娘",
+          "tags": [
+            "生气",
+            "瞪",
+            "攥拳"
+          ],
+          "description": "正面站立，皱眉攥拳。",
+          "sha256": "e5ac275df07549b39f301beb396ed712cbdb3a82ab5bc8670ea531a17addb32b",
+          "dimensions": [
+            651,
+            799
+          ],
+          "source": "用户提供的 B 站保存图；原始作者及具体授权待核实",
+          "license": "unverified",
+          "path": "assets/gpt_dragon/angry.png",
+          "git_blob_sha": "b8b2da2ba85145b1a2ecd62a7bf89e113ac16857"
+        },
+        {
+          "id": "gpt-dragon-laugh",
+          "collection": "gpt_dragon",
+          "character": "GPT白龙娘",
+          "tags": [
+            "开心",
+            "大笑",
+            "笑死",
+            "得意"
+          ],
+          "description": "闭眼张嘴大笑，脸颊微红。",
+          "sha256": "b49ce6837bb7d61dc961250e219e5ffcdc9d86e323881f2992772dfaabef14a9",
+          "dimensions": [
+            1124,
+            929
+          ],
+          "source": "用户提供的 B 站保存图；原始作者及具体授权待核实",
+          "license": "unverified",
+          "path": "assets/gpt_dragon/laugh.png",
+          "git_blob_sha": "a0707be59ce40689cf5c804753ec08bbe8bddd71"
+        }
+      ]
+    }
+  ]
+}
