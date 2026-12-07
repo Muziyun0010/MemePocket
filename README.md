@@ -1,6 +1,6 @@
 # MemePocket · 表情包口袋
 
-聊天表情包收藏。语境标签、原始来源和文件路径见 [index.json](index.json)。
+聊天表情包收藏：龙娘、其他动漫和游戏角色、适合接话的网络梗图都收。语境标签、原始来源和文件路径见 [index.json](index.json)。
 
 ## GPT 白龙娘
 
